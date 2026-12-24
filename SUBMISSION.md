@@ -18,7 +18,7 @@ OEIS including b-files, Zenodo/DataCite, arXiv/December 2026 claims and
 erdosproblemaday on 2026-12-24 found no F(n)≤200 census to 10^10 and no
 ratio-record table; this is a dated search result, not a priority proof.
 
-Repository: REPO_URL (commit COMMIT)
+Repository: https://github.com/davidbp87-droid/erdos-368-largest-prime-factor (commit 6db2b1a)
 Verification: second implementation (segmented largest-prime-factor sieve)
 agrees at 10^8 on all counts and records; a trial-division verifier checks
 every listed row; negative controls included; clean-copy rerun passed.
