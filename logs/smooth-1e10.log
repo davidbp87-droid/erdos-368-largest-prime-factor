@@ -1,0 +1,25 @@
+smooth count=38664040
+record n=100 F=101 ratio=4.762445350
+record n=101 F=101 ratio=4.741931553
+record n=104 F=13 ratio=0.602678671
+record n=120 F=11 ratio=0.479928576
+record n=125 F=7 ratio=0.300266634
+record n=224 F=7 ratio=0.239022768
+record n=1715 F=13 ratio=0.234401835
+record n=2079 F=13 ratio=0.222739533
+record n=2400 F=7 ratio=0.115552402
+record n=4374 F=7 ratio=0.099598827
+record n=123200 F=13 ratio=0.094617660
+record n=5909760 F=19 ratio=0.078152612
+record n=11859210 F=19 ratio=0.071611911
+record n=1611308699 F=31 ratio=0.068972690
+decade 10^2..10^3 minratio(F<=200)=0.239022768 at n=224 F=7
+decade 10^3..10^4 minratio(F<=200)=0.099598827 at n=4374 F=7
+decade 10^4..10^5 minratio(F<=200)=0.146183538 at n=89375 F=19
+decade 10^5..10^6 minratio(F<=200)=0.094617660 at n=123200 F=13
+decade 10^6..10^7 minratio(F<=200)=0.078152612 at n=5909760 F=19
+decade 10^7..10^8 minratio(F<=200)=0.071611911 at n=11859210 F=19
+decade 10^8..10^9 minratio(F<=200)=0.079638023 at n=370256249 F=31
+decade 10^9..10^10 minratio(F<=200)=0.068972690 at n=1611308699 F=31
+FINAL N=10000000000 B=200 smooth=38664040 pairs F<=100: 12149 F<=200: 155021 bestratio=0.068972690 at n=1611308699 F=31
+done
