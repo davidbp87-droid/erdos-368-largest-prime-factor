@@ -6,7 +6,9 @@ solution and no prize claim.**
 For $F(n)$ = largest prime factor of $n(n+1)$ (OEIS A074399), Erdős conjectured
 $F(n)\gg(\log n)^2$ for all $n$, with $F(n)<(\log n)^{2+\varepsilon}$ infinitely
 often for every $\varepsilon>0$. The best unconditional lower bound is far
-weaker (Pastén: $F(n)\gg(\log\log n)^2/\log\log\log n$).
+weaker (Pastén: $F(n)\gg(\log\log n)^2/\log\log\log n$). Related
+prior work that should be cited here (reviewer, 25 Dec 2026):
+Conrey, Holmstrom & McLaughlin, arXiv:1212.5161.
 
 ## Result (exact, reproducible)
 
@@ -57,6 +59,12 @@ gcc -O3 -o smooth2 src/smooth2.c -lm && nice -n 10 ./smooth2 10000000000 200 pai
   counts/records, checks OEIS A074399 initial terms, and includes a negative
   control (mutated $F$ is rejected).
 - Clean-copy test: package copied to a fresh directory, `run_all.sh` rerun.
+
+## References
+
+- Conrey, Holmstrom and McLaughlin, arXiv:1212.5161
+  (related prior work on largest prime factors, cited at the
+  reviewer's request).
 
 ## Disclosure
 
